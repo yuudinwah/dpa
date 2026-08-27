@@ -16,3 +16,4 @@ Repo coba-coba buat belajar **GitHub Actions** sebelum diterapin ke proyek bener
 ## Test auto-deploy
 
 Push ke-1 buat nyoba GitHub App deploy Lamund.
+x
