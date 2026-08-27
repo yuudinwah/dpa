@@ -1,0 +1,27 @@
+name: CI
+
+# Kapan workflow jalan:
+on:
+  push:
+    branches: [main]      # tiap push ke main
+  pull_request:
+    branches: [main]      # tiap PR yang menuju main
+  workflow_dispatch:       # tombol "Run workflow" manual di tab Actions
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout kode
+        uses: actions/checkout@v4
+
+      - name: Salam
+        run: echo "Halo dari GitHub Actions 👋 commit ${{ github.sha }}"
+
+      - name: Info runner & event
+        run: |
+          echo "Event   : ${{ github.event_name }}"
+          echo "Ref     : ${{ github.ref }}"
+          echo "Runner  : $(uname -srm)"
+          echo "Workdir : $(pwd)"
+          ls -la
