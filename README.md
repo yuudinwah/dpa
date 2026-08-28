@@ -17,3 +17,7 @@ Repo coba-coba buat belajar **GitHub Actions** sebelum diterapin ke proyek bener
 
 Push ke-1 buat nyoba GitHub App deploy Lamund.
 x
+
+## Preview test
+
+Branch ini buat nyoba PR preview deployment.
