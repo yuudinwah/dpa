@@ -21,3 +21,4 @@ x
 ## Preview test
 
 Branch ini buat nyoba PR preview deployment.
+trigger preview
